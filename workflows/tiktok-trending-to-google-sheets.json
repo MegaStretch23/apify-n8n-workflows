@@ -1,9 +1,9 @@
 {
-  "name": "TikTok trending hashtags, sounds and creators to Google Sheets (Apify)",
+  "name": "TikTok trending hashtags and creators to Google Sheets (Apify)",
   "nodes": [
     {
       "parameters": {
-        "content": "## TikTok trending hashtags, sounds and creators to Google Sheets (Apify)\n\n1. Add your **Apify** credential (Apify API token) to the Apify node.\n2. Add a **Google Sheets** credential and pick your spreadsheet in the last node.\n3. Edit the input JSON in the Apify node.\n4. Click Execute workflow. The Actor is pay per event: [https://apify.com/johnveds15/tiktok-trending-scraper](https://apify.com/johnveds15/tiktok-trending-scraper). The Apify node's *Maximum Cost per Run* is set so one run cannot exceed it.",
+        "content": "## TikTok trending hashtags and creators to Google Sheets (Apify)\n\n1. Add your **Apify** credential (Apify API token) to the Apify node.\n2. Add a **Google Sheets** credential and pick your spreadsheet in the last node.\n3. Edit the input JSON in the Apify node.\n4. Click Execute workflow. The Actor is pay per event: [https://apify.com/johnveds15/tiktok-trending-scraper](https://apify.com/johnveds15/tiktok-trending-scraper). The Apify node's *Maximum Cost per Run* is set so one run cannot exceed it.",
         "height": 260,
         "width": 520
       },
@@ -34,7 +34,7 @@
         "actorSource": "recentlyUsed",
         "actorId": "johnveds15~tiktok-trending-scraper",
         "actorInputMode": "json",
-        "customBody": "{\n  \"countryCode\": \"US\",\n  \"period\": 7,\n  \"categories\": [\n    \"hashtags\",\n    \"sounds\",\n    \"creators\"\n  ],\n  \"limit\": 20\n}",
+        "customBody": "{\n  \"countryCode\": \"US\",\n  \"period\": 7,\n  \"categories\": [\n    \"hashtags\",\n    \"creators\"\n  ],\n  \"limit\": 20\n}",
         "timeout": null,
         "memory": 1024,
         "maxTotalChargeUsd": 0.5,
